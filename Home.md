@@ -15,7 +15,7 @@
 - [Results](#results)
 
 ## Introduction
-Welcome to the Face Recognition Attendance System! Developed during a Machine Learning Internship at Diffuse AI, this web application automates the attendance tracking process using facial recognition technology. It logs attendance details such as date, name, and time ("In" and "Out"), storing them in CSV files organized by date. Administrators can easily view these records through the Admin page.
+Welcome to the Face Recognition Attendance System Project! Developed during a Machine Learning Internship at Diffuse AI, this web application automates the attendance tracking process using facial recognition technology. It logs attendance details such as date, name, and time ("In" and "Out"), storing them in CSV files organized by date. Administrators can easily view these records through the Admin page.
 
 ## Technologies Used
 - **HTML**: For web page structure.
